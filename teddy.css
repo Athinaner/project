@@ -1,0 +1,82 @@
+/*h1 {color: black;
+text-align: center;
+background-color: burlywood;}
+
+h2,h3{text-align: center;
+color: darkred;
+background-color: beige;}
+
+ul{text-align: center;
+color: black;
+background-color:darkolivegreen;
+opacity: calc(0.9);
+ padding: 20px;
+width: fit-content;}
+
+ul:hover{color: antiquewhite;}
+
+li{text-align: left;
+text-decoration: dotted;
+column-gap: normal;
+color: burlywood;}
+
+p{text-align: justify;
+background-color: lightblue;}*/
+
+/*body{
+    background-color:#cee8e9;
+}*/
+
+body{background-color: rgb(217, 234, 202);}
+h1{text-align: center;}
+
+ul{text-align: center;
+color: rgb(220, 67, 67);
+background-color:rgb(17, 2, 23);
+opacity: calc(0.9);
+ padding: 20px;
+width: fit-content;}
+
+ul:hover{color: rgb(89, 119, 132);}
+
+li{text-align: left;
+text-decoration: dotted;
+column-gap: normal;
+color: rgb(89, 119, 132);}
+
+.section {
+    display:flex;
+    gap: 10px;
+    margin: 10px;
+}
+
+.section-box {
+    background: #9cafd7;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    justify-content: space-evenly;
+    margin: 20px;
+}
+
+.section-box ul {
+    list-style: square;
+    padding-block: 20px;
+    justify-content: space-evenly;
+}
+
+.faq-section{
+    background-color: aliceblue;
+    padding-block: 20px;
+    border-radius: 10px;
+    width: auto;
+    box-shadow: 10%;
+}
+
+.faq-box{
+    list-style: square;
+    padding-block: 20px;
+    
+
+}
